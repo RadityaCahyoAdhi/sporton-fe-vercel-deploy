@@ -93,7 +93,7 @@ const BankInfoModal = ({
   }, [bank, isOpen]);
 
   return (
-    <Modal isOpen={isOpen} onClose={onClose} title="Add New Bank Account">
+    <Modal isOpen={isOpen} onClose={onClose} title={isEditMode ? "Edit Bank Account" : "Add New Bank Account"}>
       <form onSubmit={handleSubmit} className="flex flex-col gap-6">
         <div className="flex flex-col gap-4 w-full">
           <div className="input-group-admin">
