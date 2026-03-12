@@ -5,7 +5,7 @@ const nextConfig: NextConfig = {
     remotePatterns: [
       {
         protocol: "https",
-        hostname: "sporton-be-production-9478.up.railway.app",
+        hostname: "sporton-be-guyu.onrender.com",
         pathname: "/uploads/**",
       },
     ],
